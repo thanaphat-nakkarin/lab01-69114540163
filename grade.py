@@ -18,4 +18,11 @@ def average(scores):
     return round(sum(scores) / len(scores), 2)
 
 def is_pass(score):
-    return 50 <= score < 80
+    return score >= 50
+
+
+if __name__ == "__main__":
+    sample_scores = [80, 75, 79]
+    avg = average(sample_scores)
+    print(f"Average: {avg}")
+    print(f"Grade: {to_grade(avg)}")
