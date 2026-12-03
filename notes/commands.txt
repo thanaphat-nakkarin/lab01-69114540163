@@ -1,0 +1,5 @@
+git clone https://github.com/username/lab01-69114540163.git
+git status
+git add .
+git commit -m "Add main.py and notes"
+git push
